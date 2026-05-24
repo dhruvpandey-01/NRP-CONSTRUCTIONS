@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NRP CONSTRUCTIONS</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    nav{
+      background:#111;
+      padding:15px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    nav ul{
+      display:flex;
+      justify-content:center;
+      list-style:none;
+      flex-wrap:wrap;
+    }
+
+    nav ul li{
+      margin:10px 20px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    header{
+      background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80');
+      background-size:cover;
+      background-position:center;
+      height:90vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    header h1{
+      font-size:4rem;
+      margin-bottom:20px;
+    }
+
+    header p{
+      max-width:800px;
+      font-size:1.2rem;
+    }
+
+    section{
+      padding:70px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+    }
+
+    .section-title h2{
+      font-size:2.5rem;
+      color:#222;
+    }
+
+    .about, .contact{
+      background:white;
+      padding:40px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .service-box{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .service-box h3{
+      color:#f4b400;
+      margin-bottom:15px;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+      margin-top:20px;
+    }
+
+    .project-card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .project-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .project-content{
+      padding:20px;
+    }
+
+    .project-content h3{
+      margin-bottom:10px;
+      color:#f4b400;
+    }
+
+    .upload-section{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      margin-top:40px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .upload-section input,
+    .upload-section textarea,
+    .upload-section select{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    .upload-section button{
+      background:#f4b400;
+      border:none;
+      padding:12px 25px;
+      font-weight:bold;
+      cursor:pointer;
+      border-radius:5px;
+    }
+
+    .upload-section button:hover{
+      background:#222;
+      color:white;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<header>
+  <h1>NRP CONSTRUCTIONS</h1>
+  <p>
+    Delivering High Quality Construction Work with Trust and Excellence.
+    We undertake Government and Private Tenders with highly skilled staff and reliable service.
+  </p>
+</header>
+
+<!-- About -->
+<section id="about">
+  <div class="section-title">
+    <h2>About Us</h2>
+  </div>
+
+  <div class="about">
+    <p>
+      NRP CONSTRUCTIONS is a trusted construction company providing
+      high-quality infrastructure and building solutions for government
+      and private projects. Our skilled workforce and engineering expertise
+      ensure excellent results and customer satisfaction.
+    </p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="section-title">
+    <h2>Our Services</h2>
+  </div>
+
+  <div class="services">
+
+    <div class="service-box">
+      <h3>Government Tenders</h3>
+      <p>Professional execution of government construction projects.</p>
+    </div>
+
+    <div class="service-box">
+      <h3>Private Projects</h3>
+      <p>Residential, commercial, and industrial construction services.</p>
+    </div>
+
+    <div class="service-box">
+      <h3>High Quality Staff</h3>
+      <p>Experienced engineers and skilled workers delivering excellence.</p>
+    </div>
+
+    <div class="service-box">
+      <h3>Trustworthy Services</h3>
+      <p>Reliable work, transparency, and customer satisfaction.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+
+  <div class="section-title">
+    <h2>Our Projects</h2>
+  </div>
+
+  <!-- Ongoing Projects -->
+  <h2 style="color:#f4b400;">Ongoing Projects</h2>
+
+  <div class="projects" id="ongoingProjects">
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80">
+      <div class="project-content">
+        <h3>Road Construction Project</h3>
+        <p>Ongoing highway and infrastructure development work.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <br><br>
+
+  <!-- Completed Projects -->
+  <h2 style="color:#f4b400;">Completed Projects</h2>
+
+  <div class="projects" id="completedProjects">
+
+    <div class="project-card">
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80">
+      <div class="project-content">
+        <h3>Residential Building</h3>
+        <p>Successfully completed premium apartment construction project.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Upload Section -->
+  <div class="upload-section">
+
+    <h2 style="margin-bottom:20px;">Upload New Project</h2>
+
+    <input type="text" id="projectTitle" placeholder="Project Title">
+
+    <textarea id="projectDescription" rows="4" placeholder="Project Description"></textarea>
+
+    <select id="projectType">
+      <option value="ongoing">Ongoing Project</option>
+      <option value="completed">Completed Project</option>
+    </select>
+
+    <input type="file" id="projectImage" accept="image/*">
+
+    <button onclick="addProject()">Add Project</button>
+
+  </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact">
+
+  <div class="section-title">
+    <h2>Contact Us</h2>
+  </div>
+
+  <div class="contact">
+
+    <p><strong>Company:</strong> NRP CONSTRUCTIONS</p>
+
+    <p><strong>Phone:</strong> 9389844640</p>
+
+    <p><strong>Email:</strong> dp9314389@gmail.com</p>
+
+    <p>
+      Contact us for government and private construction projects.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 NRP CONSTRUCTIONS | All Rights Reserved</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+
+function addProject(){
+
+  const title = document.getElementById("projectTitle").value;
+  const description = document.getElementById("projectDescription").value;
+  const type = document.getElementById("projectType").value;
+  const imageInput = document.getElementById("projectImage");
+
+  if(title === "" || description === "" || imageInput.files.length === 0){
+    alert("Please fill all fields.");
+    return;
+  }
+
+  const reader = new FileReader();
+
+  reader.onload = function(e){
+
+    const projectCard = document.createElement("div");
+    projectCard.classList.add("project-card");
+
+    projectCard.innerHTML = `
+      <img src="${e.target.result}">
+      <div class="project-content">
+        <h3>${title}</h3>
+        <p>${description}</p>
+      </div>
+    `;
+
+    if(type === "ongoing"){
+      document.getElementById("ongoingProjects").appendChild(projectCard);
+    } else {
+      document.getElementById("completedProjects").appendChild(projectCard);
+    }
+
+    // Clear fields
+    document.getElementById("projectTitle").value = "";
+    document.getElementById("projectDescription").value = "";
+    document.getElementById("projectImage").value = "";
+
+  };
+
+  reader.readAsDataURL(imageInput.files[0]);
+
+}
+
+</script>
+
+</body>
+</html>
